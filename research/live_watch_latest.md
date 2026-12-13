@@ -1,6 +1,6 @@
 # Game Factory Live Research Watch
 
-- Retrieved at (UTC): 2026-12-06T14:20:51.851164+00:00
+- Retrieved at (UTC): 2026-12-13T19:52:59.647914+00:00
 - Uses public metadata endpoints only; no LLM/Gemini quota is consumed by this watcher.
 - A result is a candidate for human/agent review, not automatic approval to install or ship it.
 
@@ -9,33 +9,33 @@
 Source: https://api.github.com/repos/godotengine/godot/releases?per_page=10
 Status: **ok**
 
+- [4.8-stable](https://github.com/godotengine/godot/releases/tag/4.8-stable) | 4.8-stable | published: 2026-12-10T19:16:23Z
 - [3.6.3-stable](https://github.com/godotengine/godot/releases/tag/3.6.3-stable) | 3.6.3-stable | published: 2026-08-22T14:05:19Z
 - [4.7.2-stable](https://github.com/godotengine/godot/releases/tag/4.7.2-stable) | 4.7.2-stable | published: 2026-08-18T16:12:28Z
 - [4.7.1-stable](https://github.com/godotengine/godot/releases/tag/4.7.1-stable) | 4.7.1-stable | published: 2026-07-14T18:03:10Z
 - [4.7-stable](https://github.com/godotengine/godot/releases/tag/4.7-stable) | 4.7-stable | published: 2026-06-18T12:06:17Z
-- [4.6.3-stable](https://github.com/godotengine/godot/releases/tag/4.6.3-stable) | 4.6.3-stable | published: 2026-05-20T20:49:16Z
 
 ## GitHub Godot AI/MCP repositories
 
 Source: https://api.github.com/search/repositories?q=Godot%20MCP%20AI%20agent&sort=updated&per_page=8
 Status: **ok**
 
-- [WishsmithAI/wishsmith-pantry](https://github.com/WishsmithAI/wishsmith-pantry) | updated: 2026-12-05T21:56:33Z | stars: 0 | license: MIT
-  - Open CC0-1.0 & MIT normalized, grounded (y=0), Godot 4.4 / WebGL2-ready 3D living animals, characters & props + 4-tool MCP server for AI game agents
-- [M1dwix/opencode-gamedev-studio](https://github.com/M1dwix/opencode-gamedev-studio) | updated: 2026-12-06T13:34:44Z | stars: 0 | license: MIT
-  - One-click OpenCode setup for game development: 58 AI agents, 38 skills and MCP connections for Roblox Studio, Unreal, Unity, Godot and GameMaker. Windows, macOS and Linux installers included.
-- [dcc-mcp/dcc-mcp-godot](https://github.com/dcc-mcp/dcc-mcp-godot) | updated: 2026-11-02T14:51:29Z | stars: 5 | license: MIT
-  - Godot 4 MCP editor adapter for AI agents to author scenes, scripts, UI and 2D games, inspect runtime state and run playtests through typed tools in the DCC-MCP ecosystem.
-- [RizgarOzan/playcal](https://github.com/RizgarOzan/playcal) | updated: 2026-11-26T16:58:15Z | stars: 0 | license: Apache-2.0
-  - An edit-settle-verify loop for AI agents working in Unity and Godot, plus flaky-vs-real playtests and bot-vs-human calibration.
-- [jesspig/Godot-Autopilot](https://github.com/jesspig/Godot-Autopilot) | updated: 2026-11-23T17:58:05Z | stars: 1 | license: MIT
+- [regiellis/godot-mcp-go](https://github.com/regiellis/godot-mcp-go) | updated: 2026-11-22T15:02:57Z | stars: 74 | license: MIT
+  - Build, inspect, test, and debug Godot games from your terminal. Automate repetitive work with scripts, or let an agent use the same commands. No agent, model, or AI account is required. MCP is an optional interface.
+- [stratease/gamescrye-mcp](https://github.com/stratease/gamescrye-mcp) | updated: 2026-12-13T14:57:52Z | stars: 1 | license: MIT
+  - Connect your game to Gamescrye. Agent Skill + Claude plugin for the Gamescrye MCP server: your AI coding agent reads your game design doc and proposes GDD updates from your Unity, Unreal, Godot, GameMaker or other game dev project. Every change is reviewed before it's applied.
+- [regiellis/godot-reversi](https://github.com/regiellis/godot-reversi) | updated: 2026-12-03T21:53:53Z | stars: 1 | license: MIT
+  - A complete Reversi game for Godot 4.7, built end to end by AI agents driving godot-mcp against a live editor. Everything on screen is drawn in code.
+- [bagidea/bagidea-office](https://github.com/bagidea/bagidea-office) | updated: 2026-12-12T03:15:42Z | stars: 269 | license: MIT
+  - A living AI-agent office on your desktop wallpaper — Claude Code agents that walk, work, delegate, learn & hold meetings. Per-agent swappable models (Claude/GLM/DeepSeek/Qwen/Kimi/OpenAI/Gemini/Groq/Ollama…), workflows, plugins, voice & Telegram/Discord/LINE. Open source.
+- [GrimmReaper0/spritemcp](https://github.com/GrimmReaper0/spritemcp) | updated: 2026-12-13T12:16:43Z | stars: 0 | license: MIT
+  - Zero-dependency Pixel-Art & Sprite Sheet MCP Server — deterministic 6-state rigged 2D animations, Selout outlines, and JSON atlases for AI agents.
+- [jesspig/Game-Develop-Autopilot](https://github.com/jesspig/Game-Develop-Autopilot) | updated: 2026-12-11T19:01:56Z | stars: 1 | license: MIT
   - In-editor MCP server for Godot: lets AI agents build scenes, play the running game themselves, screenshot and read logs to iterate on their own — no bridge process.
-- [ziva-sh/ziva-agent-plugin-godot](https://github.com/ziva-sh/ziva-agent-plugin-godot) | updated: 2026-11-22T16:11:02Z | stars: 43 | license: not stated
-  - AI agent plugin for Godot that builds features, fixes bugs, writes code and playtests in the editor, with parallel AI agents on Pro. Also a Godot MCP server for Claude Code, Cursor and Codex.
-- [zhuyansen/awesome-3d-skills](https://github.com/zhuyansen/awesome-3d-skills) | updated: 2026-12-05T17:07:48Z | stars: 21 | license: NOASSERTION
-  - MCP servers and skills that let AI agents work in 3D: Blender, Unity, Godot, Unreal, CAD, Three.js and 3D model generation. By type, each security-graded. English / 中文.
-- [fennaraOfficial/fennara-godot-ai](https://github.com/fennaraOfficial/fennara-godot-ai) | updated: 2026-12-06T08:06:16Z | stars: 327 | license: MIT
-  - AI chat and agent tooling for Godot, with both MCP support and in-built native chat window.
+- [gua-project/gua](https://github.com/gua-project/gua) | updated: 2026-12-08T03:23:32Z | stars: 27 | license: MIT
+  - Playwright-style UI testing for Godot & Unity. One semantic automation layer for tests, CI, and AI coding agents via MCP.
+- [laaielichter/Reverseport](https://github.com/laaielichter/Reverseport) | updated: 2026-12-12T21:14:59Z | stars: 44 | license: MIT
+  - Reverse engineer anything. Port it anywhere. MCP server, CLI and Claude Code plugin for AI coding agents: read Godot .pck, Unity IL2CPP, .NET and native builds (via your own Ghidra, IDA or Hopper), compare builds, keep proof for every claim, and port games between Godot, Unity, Unreal and three.js with parity checks. Local, MIT.
 
 ## Hugging Face Godot models
 
