@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-13T19:52:59.647914+00:00",
+  "retrieved_at": "2026-12-20T10:46:06.880622+00:00",
   "purpose": "low-cost live discovery for the Autonomous Godot Game Factory",
   "model_calls": 0,
   "gemini_calls": 0,
@@ -8,7 +8,7 @@
     {
       "source": "Godot stable releases",
       "url": "https://api.github.com/repos/godotengine/godot/releases?per_page=10",
-      "retrieved_at": "2026-12-13T19:52:59.647926+00:00",
+      "retrieved_at": "2026-12-20T10:46:06.880632+00:00",
       "status": "ok",
       "items": [
         {
@@ -46,71 +46,71 @@
     {
       "source": "GitHub Godot AI/MCP repositories",
       "url": "https://api.github.com/search/repositories?q=Godot%20MCP%20AI%20agent&sort=updated&per_page=8",
-      "retrieved_at": "2026-12-13T19:52:59.917068+00:00",
+      "retrieved_at": "2026-12-20T10:46:07.501755+00:00",
       "status": "ok",
       "items": [
         {
-          "name": "regiellis/godot-mcp-go",
-          "description": "Build, inspect, test, and debug Godot games from your terminal. Automate repetitive work with scripts, or let an agent use the same commands. No agent, model, or AI account is required. MCP is an optional interface.",
-          "url": "https://github.com/regiellis/godot-mcp-go",
-          "updated_at": "2026-11-22T15:02:57Z",
-          "stars": 74,
-          "license": "MIT"
-        },
-        {
-          "name": "stratease/gamescrye-mcp",
-          "description": "Connect your game to Gamescrye. Agent Skill + Claude plugin for the Gamescrye MCP server: your AI coding agent reads your game design doc and proposes GDD updates from your Unity, Unreal, Godot, GameMaker or other game dev project. Every change is reviewed before it's applied.",
-          "url": "https://github.com/stratease/gamescrye-mcp",
-          "updated_at": "2026-12-13T14:57:52Z",
-          "stars": 1,
-          "license": "MIT"
-        },
-        {
-          "name": "regiellis/godot-reversi",
-          "description": "A complete Reversi game for Godot 4.7, built end to end by AI agents driving godot-mcp against a live editor. Everything on screen is drawn in code.",
-          "url": "https://github.com/regiellis/godot-reversi",
-          "updated_at": "2026-12-03T21:53:53Z",
-          "stars": 1,
-          "license": "MIT"
-        },
-        {
-          "name": "bagidea/bagidea-office",
-          "description": "A living AI-agent office on your desktop wallpaper — Claude Code agents that walk, work, delegate, learn & hold meetings. Per-agent swappable models (Claude/GLM/DeepSeek/Qwen/Kimi/OpenAI/Gemini/Groq/Ollama…), workflows, plugins, voice & Telegram/Discord/LINE. Open source.",
-          "url": "https://github.com/bagidea/bagidea-office",
-          "updated_at": "2026-12-12T03:15:42Z",
-          "stars": 269,
-          "license": "MIT"
-        },
-        {
-          "name": "GrimmReaper0/spritemcp",
-          "description": "Zero-dependency Pixel-Art & Sprite Sheet MCP Server — deterministic 6-state rigged 2D animations, Selout outlines, and JSON atlases for AI agents.",
-          "url": "https://github.com/GrimmReaper0/spritemcp",
-          "updated_at": "2026-12-13T12:16:43Z",
+          "name": "gumustudio/XiaHuaAgentForGameDesigner",
+          "description": "专为游戏策划打造的 AI Agent 桌面工作台：无损 OOXML 防冲突配表 × 独立 Univer 工作台 × 渐进式策划案知识库 × 独立真浏览器 × UE/Unity/Godot/Cocos 四大引擎 MCP（非商用源可用 · NO CLAUDE · 商用需授权）",
+          "url": "https://github.com/gumustudio/XiaHuaAgentForGameDesigner",
+          "updated_at": "2026-12-20T10:30:16Z",
           "stars": 0,
+          "license": "NOASSERTION"
+        },
+        {
+          "name": "Zaneris/passenger",
+          "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+          "url": "https://github.com/Zaneris/passenger",
+          "updated_at": "2026-12-20T10:23:16Z",
+          "stars": 2366,
           "license": "MIT"
         },
         {
-          "name": "jesspig/Game-Develop-Autopilot",
-          "description": "In-editor MCP server for Godot: lets AI agents build scenes, play the running game themselves, screenshot and read logs to iterate on their own — no bridge process.",
-          "url": "https://github.com/jesspig/Game-Develop-Autopilot",
-          "updated_at": "2026-12-11T19:01:56Z",
+          "name": "zerokool-ch/gildwerk",
+          "description": "Gildwerk – Agentic Game Development: self-hosted portal for small game projects – bugs, ideas, story, builds, AI agent teams, statistics. Python with no dependencies, Docker, Unraid, EN/DE, MCP. made with ♥ by zerokool.ch",
+          "url": "https://github.com/zerokool-ch/gildwerk",
+          "updated_at": "2026-12-18T09:06:12Z",
+          "stars": 2,
+          "license": "AGPL-3.0"
+        },
+        {
+          "name": "seradotcom/semwright",
+          "description": "Open runtime for AI agents to use real software.",
+          "url": "https://github.com/seradotcom/semwright",
+          "updated_at": "2026-11-03T20:25:35Z",
+          "stars": 7,
+          "license": "Apache-2.0"
+        },
+        {
+          "name": "rtmandreyev/construct",
+          "description": "Persistent, editable objects for AI agents: researched part by part, honest about what is known, and carried into worlds, film, web, games, CAD and print.",
+          "url": "https://github.com/rtmandreyev/construct",
+          "updated_at": "2026-12-20T00:48:05Z",
+          "stars": 217,
+          "license": "Apache-2.0"
+        },
+        {
+          "name": "Steve524/HoodBridge",
+          "description": "MCP server for the game HOOD: let AI agents start, inspect, and drive the game (screenshots, player, items, input, GDScript eval). Built for testing HOOD mods.",
+          "url": "https://github.com/Steve524/HoodBridge",
+          "updated_at": "2026-12-18T07:02:08Z",
+          "stars": 0,
+          "license": null
+        },
+        {
+          "name": "DU8866-nice/awesome-ai-3d",
+          "description": "AI 做 3D：让 AI 建模、出 CAD、3D 打印、图生 3D、操作 Blender / Unity / Godot 的开源工具大全，每个仓库都做过钓鱼检查 · Awesome tools for making 3D with AI: agent modeling engines, Blender and game-engine MCP, text-to-CAD, 3D printing, image-to-3D",
+          "url": "https://github.com/DU8866-nice/awesome-ai-3d",
+          "updated_at": "2026-12-11T10:00:17Z",
           "stars": 1,
-          "license": "MIT"
+          "license": "CC0-1.0"
         },
         {
-          "name": "gua-project/gua",
-          "description": "Playwright-style UI testing for Godot & Unity. One semantic automation layer for tests, CI, and AI coding agents via MCP.",
-          "url": "https://github.com/gua-project/gua",
-          "updated_at": "2026-12-08T03:23:32Z",
-          "stars": 27,
-          "license": "MIT"
-        },
-        {
-          "name": "laaielichter/Reverseport",
-          "description": "Reverse engineer anything. Port it anywhere. MCP server, CLI and Claude Code plugin for AI coding agents: read Godot .pck, Unity IL2CPP, .NET and native builds (via your own Ghidra, IDA or Hopper), compare builds, keep proof for every claim, and port games between Godot, Unity, Unreal and three.js with parity checks. Local, MIT.",
-          "url": "https://github.com/laaielichter/Reverseport",
-          "updated_at": "2026-12-12T21:14:59Z",
-          "stars": 44,
+          "name": "tienedev/godot-ai-toolkit",
+          "description": "Claude Code toolkit for Godot 4 games: skills, agents, hooks, Godot MCP",
+          "url": "https://github.com/tienedev/godot-ai-toolkit",
+          "updated_at": "2026-12-18T09:53:12Z",
+          "stars": 0,
           "license": "MIT"
         }
       ]
@@ -118,9 +118,41 @@
     {
       "source": "Hugging Face Godot models",
       "url": "https://huggingface.co/api/models?search=godot&limit=10&sort=lastModified&direction=-1",
-      "retrieved_at": "2026-12-13T19:53:00.196844+00:00",
+      "retrieved_at": "2026-12-20T10:46:08.086981+00:00",
       "status": "ok",
       "items": [
+        {
+          "id": "KMCLabs/LMF3-1.7B-Godot-Docs-GGUF",
+          "url": "https://huggingface.co/KMCLabs/LMF3-1.7B-Godot-Docs-GGUF",
+          "last_modified": "2026-12-15T20:06:03.000Z",
+          "pipeline_tag": null,
+          "downloads": 341,
+          "likes": 0
+        },
+        {
+          "id": "KMCLabs/LMF3-1.7B-Godot-Docs",
+          "url": "https://huggingface.co/KMCLabs/LMF3-1.7B-Godot-Docs",
+          "last_modified": "2026-12-15T20:03:21.000Z",
+          "pipeline_tag": "text-generation",
+          "downloads": 88,
+          "likes": 0
+        },
+        {
+          "id": "KMCLabs/LMF3-1.7B-Godot-Reasoning-GGUF",
+          "url": "https://huggingface.co/KMCLabs/LMF3-1.7B-Godot-Reasoning-GGUF",
+          "last_modified": "2026-12-15T15:21:38.000Z",
+          "pipeline_tag": null,
+          "downloads": 380,
+          "likes": 0
+        },
+        {
+          "id": "KMCLabs/LMF3-1.7B-Godot-Reasoning",
+          "url": "https://huggingface.co/KMCLabs/LMF3-1.7B-Godot-Reasoning",
+          "last_modified": "2026-12-15T15:17:27.000Z",
+          "pipeline_tag": "text-generation",
+          "downloads": 111,
+          "likes": 0
+        },
         {
           "id": "tritan23332233/qwen35-4b-godot-lora",
           "url": "https://huggingface.co/tritan23332233/qwen35-4b-godot-lora",
@@ -150,7 +182,7 @@
           "url": "https://huggingface.co/rbrasga/Godoter3.8-27B-GGUF",
           "last_modified": "2026-10-22T17:32:19.000Z",
           "pipeline_tag": "image-text-to-text",
-          "downloads": 1111,
+          "downloads": 1270,
           "likes": 2
         },
         {
@@ -158,7 +190,7 @@
           "url": "https://huggingface.co/rbrasga/Godoter3.8-27B",
           "last_modified": "2026-10-22T17:31:02.000Z",
           "pipeline_tag": "image-text-to-text",
-          "downloads": 401,
+          "downloads": 416,
           "likes": 2
         },
         {
@@ -166,40 +198,8 @@
           "url": "https://huggingface.co/mradermacher/Godoter3.8-27B-i1-GGUF",
           "last_modified": "2026-10-21T11:59:08.000Z",
           "pipeline_tag": null,
-          "downloads": 714,
+          "downloads": 831,
           "likes": 1
-        },
-        {
-          "id": "mradermacher/Godoter3.8-27B-GGUF",
-          "url": "https://huggingface.co/mradermacher/Godoter3.8-27B-GGUF",
-          "last_modified": "2026-10-21T09:23:39.000Z",
-          "pipeline_tag": null,
-          "downloads": 430,
-          "likes": 0
-        },
-        {
-          "id": "arunsrajan/qwen3.5-2b-godot-thinking-GGUF",
-          "url": "https://huggingface.co/arunsrajan/qwen3.5-2b-godot-thinking-GGUF",
-          "last_modified": "2026-10-11T11:14:03.000Z",
-          "pipeline_tag": null,
-          "downloads": 285,
-          "likes": 0
-        },
-        {
-          "id": "arunsrajan/qwen3.5-2b-godot-thinking",
-          "url": "https://huggingface.co/arunsrajan/qwen3.5-2b-godot-thinking",
-          "last_modified": "2026-10-11T10:59:30.000Z",
-          "pipeline_tag": "image-text-to-text",
-          "downloads": 46,
-          "likes": 0
-        },
-        {
-          "id": "arunsrajan/qwen3.5-2b-godot-docs-GGUF",
-          "url": "https://huggingface.co/arunsrajan/qwen3.5-2b-godot-docs-GGUF",
-          "last_modified": "2026-10-11T08:45:38.000Z",
-          "pipeline_tag": null,
-          "downloads": 199,
-          "likes": 0
         }
       ]
     }
